@@ -19,4 +19,6 @@ bool lista_insertar_inicio(Dlista *l, void *info, size_t size);
 bool lista_insertar_fin(Dlista *l, void *info, size_t size);
 bool lista_insertar_x_pos(Dlista *l, void *info, size_t size);
 
+int lista_num_nodos(Dlista *l);
+
 #endif

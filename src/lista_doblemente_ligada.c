@@ -39,3 +39,9 @@ bool lista_insertar_x_pos(Dlista *l, void *info, size_t size){
     if(pos==0) return lista_insertar_inicio(l, info, size);
 
 }
+
+int lista_num_nodos(Dlista *l){
+    int i=0;
+    for(Nodo *tmp= l->head; tmp !=NULL; tmp= tmp->sig, i++);
+    return i;
+}
